@@ -9,3 +9,6 @@ Ce projet contient une page HTML simple et une licence MIT.
 ## Auteur
 
 Bilal Fedila
+## Site web
+
+https://bilal-fdl.github.io/Laboratoire-Module-14/
